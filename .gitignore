@@ -1,0 +1,26 @@
+# Python-specific files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data directories
+#data-yf/
+
+# Streamlit cache and temporary files
+.streamlit/
+
+# Local run files
+run_app.bat
+*.log
+
+# Editor/IDE files
+.vscode/
+
+# Custom stock lists (if they are user-specific)
+Stocks_list.txt
